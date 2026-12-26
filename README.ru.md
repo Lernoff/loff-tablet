@@ -8,9 +8,9 @@
 </p>
 
 <p align="center">
-  <strong><a href="https://github.com/Lernoff/loff-tablet/releases/download/v1.1.1/LOFF-1.1.1-win64.zip">Скачать LOFF 1.1.1 для Windows x64</a></strong>
+  <strong><a href="https://github.com/Lernoff/loff-tablet/releases/download/v1.2.0/LOFF-1.2-win64.zip">Скачать LOFF 1.2 для Windows x64</a></strong>
   &nbsp; · &nbsp;
-  <a href="https://github.com/Lernoff/loff-tablet/releases/tag/v1.1.1">Что нового</a>
+  <a href="https://github.com/Lernoff/loff-tablet/releases/tag/v1.2.0">Что нового</a>
   &nbsp; · &nbsp;
   <a href="https://github.com/Lernoff/loff-tablet/releases">Все версии</a>
   &nbsp; · &nbsp;
@@ -26,11 +26,18 @@
 
 ## Первый запуск
 
-1. [Скачайте ZIP](https://github.com/Lernoff/loff-tablet/releases/download/v1.1.1/LOFF-1.1.1-win64.zip) и распакуйте в постоянную папку, доступную для записи.
+1. [Скачайте ZIP](https://github.com/Lernoff/loff-tablet/releases/download/v1.2.0/LOFF-1.2-win64.zip) и распакуйте в постоянную папку, доступную для записи.
 2. Запустите **LOFF.exe**. Программа не подписана, поэтому Windows может показать предупреждение.
 3. Нажмите <kbd>Win</kbd> и выберите приложение. Островок сам покажет главное, затем предложит установиться и открыть настройки. И то и другое по желанию, прав администратора не нужно.
 
 Подходит для Windows 10 версии 1809 и новее и Windows 11, x64. При первом запуске панель задач Windows уходит, её возвращает <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>T</kbd>. Настройки открывает шестерёнка в раскрытой панели.
+
+<details>
+<summary><strong>Как оставить панель задач Windows</strong></summary>
+
+Откройте «Система» → «Режим» и выберите «Только островок» или нажмите <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>T</kbd>, пока панель скрыта. Панель задач и клавиша <kbd>Win</kbd> работают как обычно, а в островке остаётся то, чего они не умеют: музыка, уведомления, события, таймер, буфер обмена, полка, папки, поиск по экрану и быстрые настройки. Раскрывают его щелчок по часам и <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>W</kbd>.
+
+</details>
 
 <details>
 <summary><strong>Как искать по экрану</strong></summary>
